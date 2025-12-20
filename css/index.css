@@ -1,0 +1,28 @@
+p{
+
+    background-color: red;
+
+}
+*{
+    font-size: 40px;
+}
+pre,p{
+    background-color: turquoise;
+
+}
+
+/* id :one tag  ----#
+id :one tag  ----#
+class :more than one tag--- .
+
+{
+*/ 
+#head2{ 
+    font-size: italic;
+    color: blueviolet;
+
+}
+.ptag{
+    color: green !important;
+  font-family: 'Courier New', Courier, monospace;
+}
